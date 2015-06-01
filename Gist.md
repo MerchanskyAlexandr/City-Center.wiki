@@ -1,0 +1,1 @@
+[Gist](https://docs.google.com/document/d/1gV2i5ClGFQS29N9aPjT46wzml9bTdIznPI8FFEWsOio/edit?usp=sharing)
